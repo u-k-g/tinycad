@@ -12,4 +12,4 @@ Save designs as `.json`, not `.sc`. A `.sc` file is a zip with cached meshes, so
 
 ## Projects
 
-- `wheel_chock/`: 3D-printed chock for a 606 mm OD tire (225/50R15), 203 mm wide.
+- `wheel_chock/`: 3D-printed chock for a 606 mm OD tire (225/50R15), 203 mm wide, with a TPU heel pad held by 4 M3x16 socket head screws in heat-set inserts.
