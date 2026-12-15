@@ -35,7 +35,7 @@
     },
     {
       "name": "chock_w",
-      "expr": "203 mm",
+      "expr": "175 mm",
       "unit": "mm",
       "model": false
     },
