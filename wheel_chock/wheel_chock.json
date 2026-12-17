@@ -83,7 +83,7 @@
     },
     {
       "name": "pad_proud",
-      "expr": "2 mm",
+      "expr": "4 mm",
       "unit": "mm",
       "comment": "how far the TPU heel pad sits below the chock's base",
       "model": false
